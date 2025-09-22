@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        header{
+            border-bottom: 1px solid #e5e5e5;
+            margin-bottom: 20px;
+        }
+        .nav-link{
+            color: black;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .nav-link:hover{
+            color: green;
+            font-weight: bold;
+        }
+        .nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+            color: #fff;
+            background-color: green;
+        }
+        .icon-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+            color: greenyellow;
+            transition: color 0.3s ease;
+        }
+        .icon-link:hover {
+            text-decoration: underline;
+        }
+        .icon-link svg {
+            transition: transform 0.3s ease;
+        }
+        .icon-link:hover svg {
+            transform: translateX(0.25em);
+        }
+        .card:hover{
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+        .btn-primary{
+            background-color: green;
+            border: none;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        .btn-primary:hover{
+            background-color: darkgreen;
+        }
+        footer{
+            background-color: #f8f9fa;
+        }
+        .btn-outline-secondary{
+            border: 2px solid green;
+            color: green;
+        }
+        .btn-outline-secondary:hover{
+            background-color: green;
+            color: white;
+        }
+        img{
+            border-radius: 10px;
+            box-shadow: 5px 5px 5px grey;
+            margin-bottom: 20px;
+        }
+        h3{
+            color: green;
+            font-weight: bold;
+            margin-bottom: 5px;
+
+        }
+        .feature{
+            text-align: justify;
+            background-color:green;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #e5e5e5;
+            box-shadow:5px 5px 5px grey; ;
+        }
+        .feature:hover{
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+        .card{
+            border: 2px solid green;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow:5px 5px 5px grey; 
+            background-color: rgba(0, 128, 0, 0.57);
+        }
+        .position-relative{
+            border: 2px solid green;
+            box-shadow:5px 5px 5px grey; 
+        }h5{
+            text-align: center;
+            font-weight: bold;
+        }
+        .flex-column{
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+         <header class="d-flex justify-content-center py-3"> 
+            <ul class="nav nav-pills"> 
+                <li class="nav-item"><a href="#" class="nav-link active" aria-current="page">Home</a></li> 
+                <li class="nav-item"><a href="#" class="nav-link">Features</a></li> 
+                <li class="nav-item"><a href="#" class="nav-link">Pricing</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">FAQs</a></li>
+            </ul>
+        </header>
+    </div>
+
+
+
+    <div class="container col-xxl-8 px-4 py-5"> 
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5"> 
+            <div class="col-10 col-sm-8 col-lg-6">
+             <img src="https://res.cloudinary.com/conferences-and-exhibitions-pvt-ltd/image/upload/v1718614461/Salon-Management/2024/May/Apple-Unisex-Salon/APPLE_SALON_KHAR-19_tmhets.jpg" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700" height="500" loading="lazy"> 
+            </div>
+             <div class="col-lg-6">
+                 <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3" >TOLEX BEAUTY LOFT<br> (WE STYLE💇💅,YOU SLAY🔥💃💋)
+            </h1> 
+            <p class="lead">Exclusive Salon Experience Tailored Service for All<br>
+                Whether it's a fresh cut, rejuvenating treatment, or a unique style, our salon offers specialized services for every individual, regardless of gender. <br><br>
+
+                Customized Styling & Treatment Plans<br>
+                Our expert stylists and beauty professionals craft personalized plans, ensuring you get the best care for your hair, skin, and nails. <br><br>
+
+                Flexible Appointments & Priority Scheduling<br>
+                Book your services at your convenience with priority booking options, minimizing wait times and maximizing your experience. <br><br>
+
+                Comprehensive Product Range<br>
+                We use only top-tier, gender-neutral hair and skin products that are gentle yet effective for all hair types and skin concerns. <br><br>
+
+                Relaxing & Inviting Atmosphere<br>
+                A modern and soothing environment where every client feels welcome and pampered. Your comfort and satisfaction are our top priorities.
+             </p> 
+
+
+
+
+    <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+         <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Let's Create Your Perfect Look</button> <button type="button" class="btn btn-outline-secondary btn-lg px-4">Start Now!</button> </div> 
+        </div> 
+    </div> 
+</div>
+
+
+
+
+<div class="container">
+    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+         <div class="feature col"> 
+            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-scissors" viewBox="0 0 16 16">
+                    <path d="M3.5 3.5c-.614-.884-.074-1.962.858-2.5L8 7.226 11.642 1c.932.538 1.472 1.616.858 2.5L8.81 8.61l1.556 2.661a2.5 2.5 0 1 1-.794.637L8 9.73l-1.572 2.177a2.5 2.5 0 1 1-.794-.637L7.19 8.61zm2.5 10a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0m7 0a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0"/>
+                </svg>
+            </div>
+             <h3 class="fs-2 text-body-emphasis">MALE STYLES 👨‍🦱</h3> 
+             <p>The 2025 hair trends for an extremely advanced cut. From the rat tail to the tailored buzz, this is your barber's go-to visual guide
+        <ul>
+            <li>Afro 👩‍🦱✨</li>
+            <li>Galaxy 🌌💫👽</li>
+            <li>Side Cut 💇‍♀️✂️</li>
+            <li>Fade 👨‍🦲</li>
+            <li>Punk 🧷🎸</li>
+        </ul>
+    </p>
+     <a href="#" class="icon-link">
+        Click to view more
+        <svg class="bi" aria-hidden="true">
+            <use xlink:href="#chevron-right"></use>
+        </svg> 
+    </a>
+ </div> 
+
+
+
+
+
+<div class="feature col"> <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3"> 
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-asterisk" viewBox="0 0 16 16">
+        <path d="M8 0a1 1 0 0 1 1 1v5.268l4.562-2.634a1 1 0 1 1 1 1.732L10 8l4.562 2.634a1 1 0 1 1-1 1.732L9 9.732V15a1 1 0 1 1-2 0V9.732l-4.562 2.634a1 1 0 1 1-1-1.732L6 8 1.438 5.366a1 1 0 0 1 1-1.732L7 6.268V1a1 1 0 0 1 1-1"/>
+    </svg>
+</div> 
+<h3 class="fs-2 text-body-emphasis">
+    MANICURE & PEDICURE🧴💅🦶✨</h3> 
+<p>Transform Your Hands & Feet: Manicure & Pedicure Specials
+Service Offerings
+<ul>
+    <li>Soothing Soaks & Exfoliation 🛁🧴✨</li> 
+    <li>Expert Cuticle Care 💅🧴✂️</li>
+    <li>Nail Shaping & Buffing 💅🔧✨</li>
+    <li>Moisturizing Hand & Foot Massage. 🤲🦶💆‍♀️</li>
+    <li>Nail Art & Polish Application 🎨💅💖</li>
+    <li>Luxury Add-ons💎🌸🛍️</li>
+</ul>
+ <a href="#" class="icon-link">
+Click to view more
+<svg class="bi" aria-hidden="true">
+    <use xlink:href="#chevron-right"></use>
+</svg> 
+</a> 
+</div> 
+
+
+
+
+<div class="feature col"> 
+    <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-flower3" viewBox="0 0 16 16">
+              <path d="M11.424 8c.437-.052.811-.136 1.04-.268a2 2 0 0 0-2-3.464c-.229.132-.489.414-.752.767C9.886 4.63 10 4.264 10 4a2 2 0 1 0-4 0c0 .264.114.63.288 1.035-.263-.353-.523-.635-.752-.767a2 2 0 0 0-2 3.464c.229.132.603.216 1.04.268-.437.052-.811.136-1.04.268a2 2 0 1 0 2 3.464c.229-.132.489-.414.752-.767C6.114 11.37 6 11.736 6 12a2 2 0 1 0 4 0c0-.264-.114-.63-.288-1.035.263.353.523.635.752.767a2 2 0 1 0 2-3.464c-.229-.132-.603-.216-1.04-.268M9 4a2 2 0 0 1-.045.205q-.059.2-.183.484a13 13 0 0 1-.637 1.223L8 6.142l-.135-.23a13 13 0 0 1-.637-1.223 4 4 0 0 1-.183-.484A2 2 0 0 1 7 4a1 1 0 1 1 2 0M3.67 5.5a1 1 0 0 1 1.366-.366 2 2 0 0 1 .156.142q.142.15.326.4c.245.333.502.747.742 1.163l.13.232-.265.002a13 13 0 0 1-1.379-.06 4 4 0 0 1-.51-.083 2 2 0 0 1-.2-.064A1 1 0 0 1 3.67 5.5m1.366 5.366a1 1 0 0 1-1-1.732l.047-.02q.055-.02.153-.044.202-.048.51-.083a13 13 0 0 1 1.379-.06q.135 0 .266.002l-.131.232c-.24.416-.497.83-.742 1.163a4 4 0 0 1-.327.4 2 2 0 0 1-.155.142M9 12a1 1 0 0 1-2 0 2 2 0 0 1 .045-.206q.058-.198.183-.483c.166-.378.396-.808.637-1.223L8 9.858l.135.23c.241.415.47.845.637 1.223q.124.285.183.484A1.3 1.3 0 0 1 9 12m3.33-6.5a1 1 0 0 1-.366 1.366 2 2 0 0 1-.2.064q-.202.048-.51.083c-.412.045-.898.061-1.379.06q-.135 0-.266-.002l.131-.232c.24-.416.497-.83.742-1.163a4 4 0 0 1 .327-.4q.07-.074.114-.11l.041-.032a1 1 0 0 1 1.366.366m-1.366 5.366a2 2 0 0 1-.155-.141 4 4 0 0 1-.327-.4A13 13 0 0 1 9.74 9.16l-.13-.232.265-.002c.48-.001.967.015 1.379.06q.308.035.51.083.098.024.153.044l.048.02a1 1 0 1 1-1 1.732zM8 9a1 1 0 1 1 0-2 1 1 0 0 1 0 2"/>
+</svg> 
+</div>
+
+<h3 class="fs-2 text-body-emphasis">FEMALE STYLES👩‍🦳</h3>
+ <p>Transform Your Hair:We've got you covered with the latest hair trends and ideas on All Things Hair.
+        <ul>
+            <li>Corn Rows 👩🏾‍🦱🌽✨</li>
+            <li>Braids 👧🏽🧵</li>
+            <li>Knotless Braids 👩🏽‍🦱</li>
+            <li>Ghana Allbacks 👩🏿‍🦱</li>
+            <li>Ponytails 👧🏻</li>
+        </ul></p>
+        <a href="#" class="icon-link">
+            Click to view more </a>
+        </p>
+ </div> </div>
+</div>
+
+
+
+
+<div class="container my-5"> 
+    <div class="position-relative p-5 text-center text-muted bg-body border border-dashed rounded-5">
+         <svg class="bi mt-5 mb-3" width="48" height="48" aria-hidden="true">
+        <use xlink:href="#check2-circle"></use>
+    </svg> 
+        <h1 class="text-body-emphasis">A QUICK ONE ☺️</h1>
+     <p class="col-lg-6 mx-auto mb-4">
+        The haircuts in this guide blend traditionally masculine and feminine features to create styles packed with creative shape, texture and colour.
+    </p>
+    <button class="btn btn-primary px-5 mb-5" type="button">CHECK NOW!</button> 
+    </div>
+ </div>
+
+
+
+
+<div class="container">
+<div class="row row-cols-1 row-cols-md-3 mb-3 text-center"> <div class="col"> <div class="card mb-4 rounded-3 shadow-sm"> <div class="card-header py-3"> <h4 class="my-0 fw-normal">REGULAR😐 </h4> </div> <div class="card-body"> 
+    <h1 class="card-title pricing-card-title">$30<small class="text-body-secondary fw-light">/mo</small></h1> <ul class="list-unstyled mt-3 mb-4"> 
+        <li>Perfect for up to 10 appointments Plan ahead and enjoy your favorite treatments with ease.</li><br> 
+        <li>Includes 2 GB of photo & style storage Keep your style inspirations and makeover memories all in one place.</li><br>
+        <li>Get support via phone or in-person Have questions or need advice? We’re just a call or visit away!</li><br>
+        <li>Always available help from our friendly team Our experts are here to make your experience smooth and enjoyable anytime.</li>
+ </ul>
+  <button type="button" class="w-100 btn btn-lg btn-primary">Sign up for free</button> </div> </div> </div> <div class="col"> <div class="card mb-4 rounded-3 shadow-sm">
+    
+    
+    
+    
+    
+    <div class="card-header py-3">
+         <h4 class="my-0 fw-normal">VIP👑⭐</h4>
+         </div>
+         <div class="card-body"> 
+            <h1 class="card-title pricing-card-title">$70<small class="text-body-secondary fw-light">/mo</small></h1> 
+        <ul class="list-unstyled mt-3 mb-4"> 
+            <li> 20 Exclusive Slots for Premium Clients
+          A limited number of slots for personalized grooming services.</li>  <br>
+
+        <li>10 GB of Digital Grooming Storage
+          Keep a digital record of your grooming history, style preferences, and appointments.</li> <br>
+
+         <li>Priority Email Support
+          Enjoy exclusive priority support for all your booking and service inquiries.</li> <br>
+
+         <li>24/7 Access to the Grooming Help Center
+         Need advice on the best hair products, beard care, or new styles? Our experts are just a message away.</li>
+         </ul> 
+         <button type="button" class="w-100 btn btn-lg btn-primary">Get started</button> 
+        </div>
+     </div>
+    
+    
+
+
+
+    </div> <div class="col">  
+            <div class="card mb-4 rounded-3">
+                <div class="card-header py-3> <h4 class="my-0 fw-normal>VVIP 💎👑⭐💎</h4> </div> 
+                <div class="card-body">
+                     <h1 class="card-title pricing-card-title">$150<small class="text-body-secondary fw-light">/month</small></h1>
+                     <ul class="list-unstyled mt-3 mb-4">
+             <li>30 Client Accounts Included Exclusively tailored for VIP clients, with up to 30 accounts for personalized, premium services.</li> <br>
+             <li>Dedicated Phone & Email Support Fast-track access to our concierge team for personalized assistance and bookings. We’re always here for you.</li> <br>
+             <li>VIP Access to the Online Help Center Get top-tier support with exclusive grooming tips, product recommendations, and expert advice, all accessible online</li><br> 
+            </ul>
+            <button type="button" class="w-100 btn btn-lg btn-primary">Contact us</button> </div> </div> </div> </div>
+
+
+
+
+
+<div class="container"> 
+    <footer class="py-5"> 
+        <div class="row"> 
+            <div class="col-6 col-md-2 mb-3"> 
+                <h5>Section</h5> 
+                <ul class="nav flex-column">
+                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                </ul>
+            </div>
+
+
+
+
+           <div class="col-md-5 offset-md-1 mb-3">
+             <form> 
+                <h5>Subscribe to our newsletter📢🚨📣</h5>
+                <p>Monthly digest of what's new and exciting from us!.</p>
+             
+             <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                 <label for="newsletter1" class="visually-hidden">Email address</label>
+                 <input id="newsletter1" type="email" class="form-control" placeholder="Email address">
+                 <button class="btn btn-primary" type="button">Subscribe</button>
+                 </div> 
+                </form>
+             </div> 
+        </div>
+        
+
+
+        <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+             <p>© TOLEX CUTZ, Inc. All rights reserved.</p>
+              <ul class="list-unstyled d-flex"> 
+                <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Instagram">
+                    <svg class="bi" width="24" height="24">
+                        <use xlink:href="#instagram"></use>
+                    </svg>
+                
+                </a></li>
+                <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Facebook">
+                    <svg class="bi" width="24" height="24" aria-hidden="true">
+                        <use xlink:href="#facebook"></use>
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </div>
+</footer>
+</div>
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</body>
+</html>
